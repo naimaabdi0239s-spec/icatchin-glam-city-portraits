@@ -20,7 +20,7 @@ export function SiteFooter() {
       <div aria-hidden className="absolute inset-0 -z-10 bg-film/35" />
       <div className="mx-auto max-w-[1320px] px-6 py-12 md:px-10">
         <div className="grid gap-10 md:grid-cols-[1.5fr_0.8fr_1fr_1fr] md:gap-8">
-          <div>
+          <div className="flex flex-col items-start justify-self-start md:items-stretch">
             <Link to="/" aria-label="iCatchin Glam home" className="inline-block">
               <img
                 src={logoLight.url}
@@ -31,7 +31,7 @@ export function SiteFooter() {
                 className="h-20 w-auto"
               />
             </Link>
-            <Link to="/book" className="btn-glam btn-glam-light mt-6">
+            <Link to="/book" className="btn-glam btn-glam-light mt-6 justify-center">
               Book a look <ArrowUpRight aria-hidden />
             </Link>
           </div>
