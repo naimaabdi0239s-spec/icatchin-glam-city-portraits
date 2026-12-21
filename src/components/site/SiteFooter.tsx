@@ -14,11 +14,11 @@ export function SiteFooter() {
     <footer className="relative isolate overflow-hidden bg-film text-cream">
       <div
         aria-hidden
-        className="absolute inset-0 -z-10 bg-cover bg-center opacity-60"
+        className="absolute inset-0 -z-10 bg-cover bg-center"
         style={{ backgroundImage: `url(${pattern.url})` }}
       />
-      <div aria-hidden className="absolute inset-0 -z-10 bg-linear-to-r from-film/85 via-film/55 to-film/80" />
-      <div className="mx-auto max-w-[1320px] px-6 pb-8 pt-14 md:px-10">
+      <div aria-hidden className="absolute inset-0 -z-10 bg-film/35" />
+      <div className="mx-auto max-w-[1320px] px-6 pb-6 pt-12 md:px-10">
         <div className="grid gap-10 md:grid-cols-[1.5fr_0.8fr_1fr_1fr] md:gap-8">
           <div>
             <Link to="/" aria-label="iCatchin Glam home" className="inline-block">

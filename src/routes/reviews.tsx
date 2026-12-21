@@ -44,7 +44,7 @@ function ReviewsPage() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-[1320px] px-6 py-16 md:px-10 md:py-24">
+      <section className="mx-auto max-w-[1320px] px-6 py-12 md:px-10 md:py-16">
         <ul className="grid gap-4 md:grid-cols-2">
           {testimonials.map((t, i) => (
             <li key={i}>
@@ -75,7 +75,7 @@ function ReviewsPage() {
           aria-hidden
           className="absolute -right-10 top-1/2 hidden h-72 w-72 -translate-y-1/2 rounded-full border border-primary/40 md:block"
         />
-        <div className="mx-auto max-w-[1320px] px-6 py-20 md:px-10 md:py-24">
+        <div className="mx-auto max-w-[1320px] px-6 py-14 md:px-10 md:py-16">
           <p className="eyebrow">Your turn in the chair</p>
           <h2 className="mt-4 font-display text-5xl leading-none md:text-7xl">
             Ready for your <span className="font-script text-[1.15em] text-primary">iCatchin moment?</span>

@@ -8,12 +8,12 @@ export function GlamMenu() {
   const [active, setActive] = useState(0);
   return (
     <section id="glam-menu" className="bg-background">
-      <div className="mx-auto max-w-[1320px] px-6 py-20 md:px-10 md:py-28">
+      <div className="mx-auto max-w-[1320px] px-6 py-14 md:px-10 md:py-16">
         <p className="eyebrow">The glam menu</p>
         <h2 className="mt-4 font-display text-5xl leading-none md:text-7xl">
           A look for <span className="font-script text-[1.15em] text-violet">every moment.</span>
         </h2>
-        <div className="mt-12 grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
+        <div className="mt-8 grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:gap-12">
           <div className="hidden lg:block">
             <div className="sticky top-28 mx-auto w-[82%] -rotate-2 bg-cream p-3 pb-14 shadow-frame transition-transform duration-700 hover:rotate-0">
               <div className="relative aspect-[4/5] overflow-hidden bg-plum">

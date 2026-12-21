@@ -83,7 +83,7 @@ function BookPage() {
         </p>
       </PageHero>
 
-      <section className="mx-auto grid max-w-[1320px] gap-14 px-6 py-16 md:px-10 md:py-24 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
+      <section className="mx-auto grid max-w-[1320px] gap-10 px-6 py-12 md:px-10 md:py-16 lg:grid-cols-[0.8fr_1.2fr] lg:gap-14">
         <div>
           <p className="eyebrow">The beginning of something beautiful</p>
           <h2 className="mt-4 font-display text-4xl leading-tight md:text-5xl">

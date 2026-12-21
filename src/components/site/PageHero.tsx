@@ -13,7 +13,7 @@ export function PageHero({
 }) {
   return (
     <section className="bg-lilac">
-      <div className="mx-auto grid max-w-[1320px] items-end gap-10 px-6 py-16 md:grid-cols-[1.6fr_1fr] md:px-10 md:py-24">
+      <div className="mx-auto grid max-w-[1320px] items-end gap-10 px-6 py-12 md:grid-cols-[1.6fr_1fr] md:px-10 md:py-16">
         <div className="animate-rise">
           <p className="eyebrow">{eyebrow}</p>
           <h1 className="mt-6 font-display text-[clamp(3rem,9vw,7.5rem)] uppercase leading-[0.88] tracking-tight">

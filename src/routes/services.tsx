@@ -41,7 +41,7 @@ function ServicesPage() {
         </Link>
       </PageHero>
 
-      <section className="mx-auto max-w-[1320px] px-6 py-16 md:px-10 md:py-24">
+      <section className="mx-auto max-w-[1320px] px-6 py-12 md:px-10 md:py-16">
         <div className="grid grid-cols-1 gap-x-6 gap-y-14 sm:grid-cols-2 lg:grid-cols-6">
           {services.map((s, i) => (
             <div
@@ -55,7 +55,7 @@ function ServicesPage() {
           ))}
         </div>
 
-        <div className="mt-16 grid items-center gap-6 border-y border-foreground/25 py-8 md:grid-cols-[auto_1fr_auto] md:gap-10">
+        <div className="mt-10 grid items-center gap-6 border-y border-foreground/25 py-8 md:grid-cols-[auto_1fr_auto] md:gap-10">
           <p className="font-script text-5xl leading-none text-violet">Glam, wherever you are.</p>
           <p className="text-sm leading-relaxed">
             <strong className="font-semibold">Travel expense: ${TRAVEL_FEE}</strong> — added separately when
@@ -68,7 +68,7 @@ function ServicesPage() {
       </section>
 
       <section className="bg-lavender">
-        <div className="mx-auto flex max-w-[1320px] flex-col items-start gap-8 px-6 py-20 md:flex-row md:items-end md:justify-between md:px-10">
+        <div className="mx-auto flex max-w-[1320px] flex-col items-start gap-8 px-6 py-14 md:flex-row md:items-end md:justify-between md:px-10">
           <div>
             <p className="eyebrow">Your moment, your way</p>
             <h2 className="mt-4 font-display text-5xl leading-none md:text-7xl">
@@ -85,7 +85,7 @@ function ServicesPage() {
         </div>
       </section>
 
-      <section className="mx-auto grid max-w-[1320px] gap-12 px-6 py-20 md:px-10 md:py-28 lg:grid-cols-[0.8fr_1.2fr]">
+      <section className="mx-auto grid max-w-[1320px] gap-12 px-6 py-14 md:px-10 md:py-16 lg:grid-cols-[0.8fr_1.2fr]">
         <div>
           <p className="eyebrow">Before you book</p>
           <h2 className="mt-4 font-display text-5xl leading-none md:text-6xl">

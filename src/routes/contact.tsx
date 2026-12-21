@@ -6,10 +6,10 @@ import { useState, type FormEvent } from "react";
 import { toast } from "sonner";
 
 import { Field, inputClass } from "@/components/site/Field";
-import { FeedStrip, SocialLinks } from "@/components/site/FindUsOnline";
+import { PhotoStrip, SocialLinks } from "@/components/site/FindUsOnline";
 import { PageHero } from "@/components/site/PageHero";
 import { submitContact } from "@/lib/requests.functions";
-import { looks } from "@/lib/site";
+import { feedImages, looks } from "@/lib/site";
 
 export const Route = createFileRoute("/contact")({
   head: () => ({
@@ -65,7 +65,7 @@ function ContactPage() {
         </p>
       </PageHero>
 
-      <section className="mx-auto grid max-w-[1320px] gap-14 px-6 py-16 md:px-10 md:py-24 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
+      <section className="mx-auto grid max-w-[1320px] gap-10 px-6 py-12 md:px-10 md:py-16 lg:grid-cols-[0.8fr_1.2fr] lg:gap-14">
         <div>
           <p className="eyebrow">A little note goes a long way</p>
           <h2 className="mt-4 font-display text-4xl leading-tight md:text-5xl">
@@ -161,7 +161,7 @@ function ContactPage() {
       </section>
 
       <section className="bg-lilac">
-        <div className="mx-auto max-w-[1320px] px-6 py-16 md:px-10 md:py-20">
+        <div className="mx-auto max-w-[1320px] px-6 py-12 md:px-10 md:py-14">
           <div className="flex flex-wrap items-end justify-between gap-6">
             <div>
               <p className="eyebrow">Find us online</p>
@@ -171,7 +171,7 @@ function ContactPage() {
             </div>
             <SocialLinks />
           </div>
-          <FeedStrip className="mx-auto mt-10 h-[300px] max-w-4xl md:h-[440px]" />
+          <PhotoStrip images={feedImages} className="mt-8 h-[300px] md:h-[440px]" />
         </div>
       </section>
     </>
