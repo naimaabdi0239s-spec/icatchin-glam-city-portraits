@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- Site content (services, prices, testimonials, FAQs, social links, photo map) lives in `src/lib/site.ts`; pages read from it so the homepage, Services and Booking never disagree.
+- Booking and contact forms submit through server functions in `src/lib/requests.functions.ts`, which store the row and then notify the owner; the server recomputes the estimated total, never trusting the browser's.
+- Brand colours and fonts are tokens in `src/styles.css`; components use the tokens (`violet`, `lavender`, `orchid`, `lilac`, `plum`, `film`, `cream`), never raw colour values.
+- Photos, logo, icons and the footer pattern are CDN assets referenced through `src/assets/*.asset.json` pointers; only the favicon is a real file in `public/`.
