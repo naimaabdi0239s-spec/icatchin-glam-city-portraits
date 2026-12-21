@@ -9,7 +9,7 @@ import { Field, inputClass } from "@/components/site/Field";
 import { PhotoStrip, SocialLinks } from "@/components/site/FindUsOnline";
 import { PageHero } from "@/components/site/PageHero";
 import { submitContact } from "@/lib/requests.functions";
-import { feedImages, looks } from "@/lib/site";
+import { feedImages } from "@/lib/site";
 
 export const Route = createFileRoute("/contact")({
   head: () => ({
@@ -78,14 +78,6 @@ function ContactPage() {
           <Link to="/book" className="btn-line mt-4">
             Go to appointment request <ArrowUpRight aria-hidden />
           </Link>
-          <div className="group mt-10 hidden overflow-hidden bg-plum lg:block">
-            <img
-              src={looks.pearls}
-              alt="Glossy lip and bronze eye with pearl earrings"
-              loading="lazy"
-              className="aspect-[4/5] w-full object-cover transition-transform duration-[1200ms] group-hover:scale-105"
-            />
-          </div>
         </div>
 
         {sent ? (

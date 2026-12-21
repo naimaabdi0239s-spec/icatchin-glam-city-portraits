@@ -273,7 +273,7 @@ function Faq() {
         <div>
           <p className="eyebrow">Good to know</p>
           <h2 className="mt-3 font-display text-5xl leading-none lg:text-6xl">
-            A little <span className="font-script text-[1.15em] text-violet">Q&amp;A.</span>
+            A little FAQ
           </h2>
           <p className="mt-4 max-w-xs text-sm leading-relaxed">
             Everything you need before your moment in the chair. Still curious? Send us a note.

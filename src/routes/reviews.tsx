@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowUpRight, Star } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 
 import { PageHero } from "@/components/site/PageHero";
 import { testimonials } from "@/lib/site";
@@ -29,20 +29,6 @@ function ReviewsPage() {
           The best part of every look is the moment you see yourself. These are the little notes that followed.
         </p>
       </PageHero>
-
-      <section className="bg-primary text-primary-foreground">
-        <div className="mx-auto flex max-w-[1320px] items-center justify-center gap-6 px-6 py-8">
-          <p className="font-display text-6xl leading-none">5.0</p>
-          <div>
-            <p className="flex gap-1 text-orchid" aria-label="Five out of five stars">
-              {[0, 1, 2, 3, 4].map((i) => (
-                <Star key={i} className="h-4 w-4 fill-current" aria-hidden />
-              ))}
-            </p>
-            <p className="mt-2 text-sm">Made with care. Worn with confidence.</p>
-          </div>
-        </div>
-      </section>
 
       <section className="mx-auto max-w-[1320px] px-6 py-12 md:px-10 md:py-16">
         <ul className="grid gap-4 md:grid-cols-2">
