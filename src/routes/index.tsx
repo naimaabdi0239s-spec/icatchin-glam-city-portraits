@@ -160,7 +160,7 @@ function Philosophy() {
             <div className="group overflow-hidden bg-plum">
               <img
                 src={valeriePortrait.url}
-                alt="Valerie Abbott of Birmingham City Council in a blue velvet blazer and pearls"
+                alt="Valerie Williams of Bessemer City Council in a blue velvet blazer and pearls"
                 loading="lazy"
                 className="aspect-[3/4] h-full w-full object-cover object-top transition-transform duration-[1200ms] lg:aspect-square group-hover:scale-105"
               />
@@ -168,7 +168,7 @@ function Philosophy() {
             <div className="group overflow-hidden bg-plum">
               <img
                 src={valerieSmile.url}
-                alt="Valerie Abbott smiling outside in Birmingham"
+                alt="Valerie Williams smiling outside"
                 loading="lazy"
                 className="h-full w-full object-cover object-top transition-transform duration-[1200ms] group-hover:scale-105"
               />
@@ -179,8 +179,8 @@ function Philosophy() {
               Even the best in the city know where to get their glam.
             </p>
             <p className="mt-3 flex flex-wrap items-baseline gap-x-3 border-t border-lilac/25 pt-3 text-lilac">
-              <span className="font-display text-lg">Valerie Abbott</span>
-              <span className="eyebrow text-[0.58rem]">Birmingham City Council</span>
+              <span className="font-display text-lg">Valerie Williams</span>
+              <span className="eyebrow text-[0.58rem]">Bessemer City Council</span>
             </p>
           </figcaption>
         </figure>
