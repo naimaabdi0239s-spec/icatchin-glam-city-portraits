@@ -58,7 +58,7 @@ function Hero() {
           </div>
         </div>
       </div>
-      <div className="relative min-h-[460px] overflow-hidden bg-plum md:min-h-[580px]">
+      <div className="relative min-h-[460px] overflow-hidden bg-leather md:min-h-[580px]">
         <div className="absolute left-1/2 top-1/2 w-[58%] -translate-x-1/2 -translate-y-1/2 rotate-2 bg-cream p-3 pb-12 shadow-frame transition-transform duration-700 hover:rotate-0">
           <img
             src={looks.sleek}

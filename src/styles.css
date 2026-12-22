@@ -211,13 +211,13 @@
     position: absolute;
     inset: 0;
     z-index: -1;
-    background: var(--orchid);
+    background: var(--film) var(--leather) center / 420px auto repeat;
     transform: translateY(101%);
     transition: transform 0.45s cubic-bezier(0.2, 0.7, 0.2, 1);
   }
   &:hover,
   &:focus-visible {
-    color: var(--plum);
+    color: var(--cream);
   }
   &:hover::before,
   &:focus-visible::before {
@@ -243,6 +243,14 @@
   &::before {
     background: var(--cream);
   }
+  &:hover,
+  &:focus-visible {
+    color: var(--plum);
+  }
+}
+
+@utility bg-leather {
+  background: var(--film) var(--leather) center / 720px auto repeat;
 }
 
 @utility btn-line {

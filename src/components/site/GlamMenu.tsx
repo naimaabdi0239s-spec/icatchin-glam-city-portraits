@@ -15,7 +15,7 @@ export function GlamMenu() {
         </h2>
         <div className="mt-8 grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:gap-12">
           <div className="hidden lg:block">
-            <div className="sticky top-28 mx-auto w-[82%] -rotate-2 bg-cream p-3 pb-14 shadow-frame transition-transform duration-700 hover:rotate-0">
+            <div className="sticky top-28 mx-auto w-[82%] -rotate-2 bg-leather p-3 pb-14 shadow-frame transition-transform duration-700 hover:rotate-0">
               <div className="relative aspect-[4/5] overflow-hidden bg-plum">
                 {services.map((s, i) => (
                   <img
