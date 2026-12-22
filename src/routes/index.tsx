@@ -59,7 +59,7 @@ function Hero() {
         </div>
       </div>
       <div className="relative min-h-[460px] overflow-hidden bg-leather md:min-h-[580px]">
-        <div className="absolute left-1/2 top-1/2 w-[58%] -translate-x-1/2 -translate-y-1/2 rotate-2 bg-cream p-3 pb-12 shadow-frame transition-transform duration-700 hover:rotate-0">
+        <div className="absolute left-1/2 top-1/2 w-[58%] -translate-x-1/2 -translate-y-1/2 bg-cream p-3 pb-12 shadow-frame">
           <img
             src={looks.sleek}
             alt="Sculpted glam with winged liner and a glossy nude lip"
@@ -67,14 +67,14 @@ function Hero() {
             className="aspect-[3/4] w-full object-cover object-top"
           />
         </div>
-        <div className="absolute left-[6%] top-[8%] w-[26%] -rotate-6 bg-cream p-2 pb-8 shadow-frame transition-transform duration-700 hover:-translate-y-2 hover:-rotate-3">
+        <div className="absolute left-[6%] top-[8%] w-[26%] bg-cream p-2 pb-8 shadow-frame transition-transform duration-700 hover:-translate-y-2">
           <img
             src={looks.petal}
             alt="Soft glam with petal-pink shimmer"
             className="aspect-square w-full object-cover object-top"
           />
         </div>
-        <div className="absolute bottom-[7%] right-[5%] w-[26%] rotate-6 bg-cream p-2 pb-8 shadow-frame transition-transform duration-700 hover:-translate-y-2 hover:rotate-3">
+        <div className="absolute bottom-[7%] right-[5%] w-[26%] bg-cream p-2 pb-8 shadow-frame transition-transform duration-700 hover:-translate-y-2">
           <img
             src={looks.gloss}
             alt="Full glam on deep skin with a glossy lip"
